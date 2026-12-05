@@ -8,7 +8,7 @@
 
 I design and modernize software systems, connecting **legacy infrastructure, data and AI** with practical automation. My work connects three complementary spaces:
 
-- **Pedro Carranza** — architecture, consulting and software strategy.
+- **[Pedro Carranza](https://pedrocarranza.com)** — architecture, consulting and software strategy.
 - **[De Bits a Bots](https://debitsabots.com)** — technical knowledge, automation and AI products.
 - **[Geekeando](https://geekeando.net)** — maker learning, robotics, hardware and experimentation.
 
