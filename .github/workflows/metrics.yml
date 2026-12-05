@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Generate profile metrics
-        uses: draexx/github-metrics@master
+        uses: draexx/github-metrics@maintained
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: draexx
