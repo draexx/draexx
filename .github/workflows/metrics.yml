@@ -26,7 +26,7 @@ jobs:
           output_action: commit
           committer_branch: main
           committer_message: "chore: actualizar métricas del perfil"
-          base: header, activity, community, repositories, metadata
+          base: header, activity, community, repositories
           config_timezone: America/La_Paz
           config_display: large
           plugin_languages: yes
