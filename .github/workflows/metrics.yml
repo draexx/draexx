@@ -28,7 +28,7 @@ jobs:
           committer_message: "chore: actualizar métricas del perfil"
           base: header, activity, community, repositories, metadata
           config_timezone: America/La_Paz
-          config_display: columns
+          config_display: large
           plugin_languages: yes
           plugin_languages_ignored: html, css
           plugin_languages_limit: 8
