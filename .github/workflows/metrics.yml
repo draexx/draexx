@@ -1,0 +1,39 @@
+name: GitHub Metrics
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate profile metrics
+        uses: draexx/github-metrics@master
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: draexx
+          template: classic
+          filename: metrics.svg
+          output_action: commit
+          committer_branch: main
+          committer_message: "chore: actualizar métricas del perfil"
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/La_Paz
+          config_display: columns
+          plugin_languages: yes
+          plugin_languages_ignored: html, css
+          plugin_languages_limit: 8
+          plugin_languages_details: percentage
+          plugin_languages_other: yes
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          optimize: svg
